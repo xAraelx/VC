@@ -98,3 +98,24 @@ P4
 |- runs/                           #Curvas y configuración de los entrenamientos de los tres detectores
 |- results/                        #Resultados del vídeo (CSV y gifs) y comparativas de detectores y OCR
 ```
+
+### [PRÁCTICA 5](https://github.com/xAraelx/VC/tree/main/P5)
+
+[Guía Practica 5](https://github.com/otsedom/otsedom.github.io/tree/main/VC/P5)
+
+En esta quinta práctica, centrada en la biometría facial, se encuentran 2 prototipos que funcionan en vivo con la cámara, desarrollados dentro de un mismo cuaderno Jupyter:
+- **Proyecto 1 (Memes según gestos y emociones)**: muestra memes en pantalla según la expresión de la cara y los gestos de las manos, sin entrenar ningún modelo. Combina DeepFace (7 emociones), los blendshapes de MediaPipe Face Landmarker (guiño, lengua fuera, mofletes, beso...) y MediaPipe Gesture Recognizer (pulgar arriba, victoria, puño...), con una prioridad entre ellos y un suavizado temporal para que el meme no cambie en cada frame.
+- **Proyecto 2 (Portero de discoteca)**: estima la edad, el género y la etnia de una cara con modelos entrenados por nosotros sobre UTKFace y decide si la persona puede pasar. Se comparan tres enfoques (características clásicas HOG+LBP con SVM/KNN, las mismas características con una red densa multitarea y una CNN MobileNetV2 con *fine-tuning*) entre sí y con `DeepFace.analyze`, todos validados con k-fold estratificado y evaluados sobre el mismo test fijo.
+
+Además del cuaderno, en la carpeta se encuentran las imágenes de los memes organizadas por clase y los modelos de MediaPipe. El dataset UTKFace, la caché y los modelos entrenados no se suben por su tamaño.
+
+Para la realización de dichas tareas, se incluye en la carpeta de esta práctica un README donde se desarrolla el proceso de realización de cada tarea.
+
+Estructura de la carpeta
+```
+P5
+|- memes/                          #Imágenes de los memes, una subcarpeta por clase (happy/, guino/, Thumb_Up/...)
+|- models/                         #Modelos de MediaPipe (face_landmarker.task y gesture_recognizer.task)
+|- README.md                       #Descripción de la solución a las tareas
+|- VC_P5.ipynb                     #Cuaderno jupyter con tareas desarrolladas
+```
