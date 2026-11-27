@@ -95,7 +95,7 @@ Se ha usado un *environment* `VC_P5` con Python 3.11:
 
 ## Proyecto 1 — Memes según gestos y emociones
 
-<!-- Añadir aquí un gif de demostración, p. ej. ![Demostración](results/memes.gif) -->
+![Demostración](results/memes.gif)
 
 ### Modelos y clases
 
@@ -374,8 +374,6 @@ El programa final usa la webcam y el modelo que se le pase en la celda de ejecuc
    - **Si no pasa:** **una** imagen elegida al azar de `portero/rechazado/<carpeta>/` (la carpeta indicada en la regla; varias reglas pueden compartirla), **completa y centrada sobre la cara** de la persona, con `REJECTED_SCALE` (2,2) veces el alto de la cara. Si no cabe en la escena se reduce, y se desplaza lo justo para no salirse. Si la carpeta de un motivo está vacía o no existe, se usan las genéricas de `portero/rechazado/`.
    - Las imágenes se eligen una sola vez por veredicto, así que no cambian mientras dura. Se admiten PNG (con transparencia; las partes transparentes dejan ver la cara), JPG/JFIF, WEBP y BMP.
 7. **Texto ajustado a la escena.** Arriba se escribe "PASA" o "NO PASA" en grande, debajo el motivo y luego la edad, el género y la etnia estimados. Los motivos pueden ser largos, así que cada texto se parte en líneas por palabras y, si aun así ocupa más de 3 líneas (`MAX_TEXT_LINES`), se reduce la letra hasta un mínimo (`MIN_TEXT_SIZE`); cada línea se coloca según lo que ocupa la anterior. Lo mismo se aplica a la línea de datos reales de la simulación. Este ajuste es propio del portero: los memes siguen usando el texto de las utilidades comunes.
-
-<!-- Añadir aquí un gif de demostración, p. ej. ![Portero](results/portero.gif) -->
 
 ### Simulación con caras del dataset
 
